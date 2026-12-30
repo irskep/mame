@@ -316,6 +316,9 @@ void osd_common_t::register_options()
 #if defined(OSD_MAC)
 	REGISTER_MODULE(m_mod_man, MOUSEINPUT_MAC);
 #endif
+#if defined(SDLMAME_MACOSX) || defined(OSD_MAC)
+	REGISTER_MODULE(m_mod_man, MOUSEINPUT_SPEEDEDITOR);
+#endif
 	REGISTER_MODULE(m_mod_man, MOUSEINPUT_RAWINPUT);
 	REGISTER_MODULE(m_mod_man, MOUSEINPUT_DINPUT);
 	REGISTER_MODULE(m_mod_man, MOUSEINPUT_WIN32);
